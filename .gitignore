@@ -1,0 +1,14 @@
+# Prometheus data
+prometheus/data/
+
+# Grafana data
+grafana/data/
+
+# Environment files
+.env
+
+# Alertmanager config (contains environment variable references, but protected as best practice)
+alertmanager/alertmanager.yml
+
+# Logs
+*.log
